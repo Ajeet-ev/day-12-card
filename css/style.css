@@ -1,0 +1,290 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#eef2f7;
+
+}
+
+.profile-section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* ================= Card ================= */
+
+.profile-card{
+
+    width:380px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.profile-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ================= Cover ================= */
+
+.cover-image{
+
+    height:180px;
+
+}
+
+.cover-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+/* ================= Profile Image ================= */
+
+.profile-image{
+
+    position:absolute;
+
+    top:105px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:10;
+
+}
+
+.profile-image img{
+
+    width:130px;
+
+    height:130px;
+
+    border-radius:50%;
+
+    border:5px solid #fff;
+
+    object-fit:cover;
+
+}
+
+/* ================= Online Status ================= */
+
+.online-status{
+
+    width:20px;
+
+    height:20px;
+
+    background:#2ecc71;
+
+    border-radius:50%;
+
+    border:3px solid white;
+
+    position:absolute;
+
+    bottom:12px;
+
+    right:8px;
+
+}
+
+/* ================= Content ================= */
+
+.profile-content{
+
+    text-align:center;
+
+    padding:80px 25px 30px;
+
+}
+
+.profile-content h2{
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.designation{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+
+/* ================= Contact ================= */
+
+.contact{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.contact a{
+
+    text-decoration:none;
+
+    color:#444;
+
+    font-weight:600;
+
+}
+
+.contact i{
+
+    color:#0077ff;
+
+    margin-right:10px;
+
+}
+
+/* ================= Skills ================= */
+
+.skills{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+.skills span{
+
+    background:#f1f5f9;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+.skills span:hover{
+
+    background:#0077ff;
+
+    color:white;
+
+}
+
+/* ================= Buttons ================= */
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.buttons a{
+
+    flex:1;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    padding:13px;
+
+    border-radius:8px;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.follow-btn{
+
+    background:#0077ff;
+
+}
+
+.message-btn{
+
+    background:#222;
+
+}
+
+.follow-btn:hover{
+
+    background:#0056d2;
+
+}
+
+.message-btn:hover{
+
+    background:#444;
+
+}
+
+/* ================= Responsive ================= */
+
+@media(max-width:480px){
+
+.profile-card{
+
+    width:100%;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+}
